@@ -1,0 +1,64 @@
+{
+  "trained_at": "2026-12-16T13:18:43.488963+00:00",
+  "models": {
+    "esol_solubility_xgb": {
+      "name": "BioNova ESOL XGBRegressor",
+      "version": "1.0.0",
+      "dataset": "Curated MoleculeNet ESOL & FDA Small-Molecule Benchmark",
+      "n_samples": 40,
+      "cv_r2": 0.656,
+      "cv_rmse": 0.848
+    },
+    "bbbp_classifier_xgb": {
+      "name": "BioNova BBBP XGBClassifier",
+      "version": "1.0.0",
+      "dataset": "Curated MoleculeNet BBBP Benchmark",
+      "n_samples": 40,
+      "cv_accuracy": 0.8
+    },
+    "cyp3a4_classifier_rf": {
+      "name": "BioNova CYP3A4 RandomForestClassifier",
+      "version": "1.0.0",
+      "dataset": "Curated ChEMBL/FDA CYP3A4 Benchmark",
+      "n_samples": 40,
+      "cv_accuracy": 0.825
+    },
+    "toxicity_classifier_xgb": {
+      "name": "BioNova Toxicity Alert XGBClassifier",
+      "version": "1.0.0",
+      "dataset": "Curated MoleculeNet ClinTox/FDA Alert Benchmark",
+      "n_samples": 40,
+      "cv_accuracy": 0.625
+    },
+    "therapy_sensitivity_rf": {
+      "name": "BioNova Biomarker-Therapy RandomForest",
+      "version": "1.0.0",
+      "dataset": "Curated FDA/CIViC/DepMap Biomarker-Therapy Benchmark",
+      "n_samples": 18
+    }
+  },
+  "datasets": [
+    {
+      "name": "MoleculeNet ESOL & ADMET Curated Benchmark",
+      "module": "drug_discovery / admet_analysis",
+      "source": "MoleculeNet (ESOL, BBBP, ClinTox) & ChEMBL/PubChem FDA Reference Set",
+      "version": "2025.1-curated",
+      "description": "Curated small-molecule benchmark with verified SMILES, experimental LogS solubility, BBBP, HIA, CYP3A4 interaction, and clinical toxicity alerts.",
+      "record_count": 40,
+      "license": "MIT / CC-BY-4.0 (Public Scientific Benchmark)",
+      "validation_status": "validated",
+      "last_trained_at": "2026-12-16T13:18:43.488963+00:00"
+    },
+    {
+      "name": "Biomarker-Therapy Sensitivity Curated Benchmark",
+      "module": "therapy_prediction / cell_gene_therapy",
+      "source": "FDA Oncology Approvals, CIViC, PharmGKB & DepMap GDSC Reference Literature",
+      "version": "2025.1-curated",
+      "description": "Documented biomarker, genetic mutation, and targeted/cell/gene therapy sensitivity associations for research comparison.",
+      "record_count": 18,
+      "license": "CC0 / Public Biomedical Literature",
+      "validation_status": "validated",
+      "last_trained_at": "2026-12-16T13:18:43.488963+00:00"
+    }
+  ]
+}

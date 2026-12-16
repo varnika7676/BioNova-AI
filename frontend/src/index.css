@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+:root {
+  --navy-900: #102A43;
+  --navy-800: #1D3B58;
+  --primary-blue: #1261A0;
+  --teal-500: #159A9C;
+  --cyan-400: #2CB1BC;
+  --bg-light: #F5F9FD;
+  --white: #FFFFFF;
+  --text-secondary: #627D98;
+  --border-subtle: #D9E2EC;
+  --danger: #D64545;
+  --success: #199473;
+  --warning: #DE911D;
+  --shadow-sm: 0 1px 3px rgba(16, 42, 67, 0.08);
+  --shadow-md: 0 4px 16px rgba(16, 42, 67, 0.08);
+  --radius-md: 12px;
+  --radius-sm: 8px;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--bg-light);
+  color: var(--navy-900);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-mono-bio {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.bionova-card {
+  background: var(--white);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.bionova-card-elevated {
+  background: var(--white);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+}
+
+.bionova-input {
+  width: 100%;
+  border: 1px solid #BCCCDC;
+  border-radius: 8px;
+  padding: 0.625rem 0.875rem;
+  font-size: 0.925rem;
+  color: var(--navy-900);
+  background: #FFFFFF;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.bionova-input:focus {
+  outline: none;
+  border-color: var(--teal-500);
+  box-shadow: 0 0 0 3px rgba(21, 154, 156, 0.15);
+}
+
+.bionova-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background: linear-gradient(135deg, var(--primary-blue), var(--teal-500));
+  color: #FFFFFF;
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 0.625rem 1.25rem;
+  transition: opacity 0.15s ease, transform 0.1s ease;
+}
+
+.bionova-btn-primary:hover:not(:disabled) {
+  opacity: 0.94;
+}
+
+.bionova-btn-primary:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}

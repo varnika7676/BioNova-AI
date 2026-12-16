@@ -1,0 +1,19 @@
+disease_type,biomarker,mutation,therapy_name,mechanism,evidence_source,response_score,sensitivity_label,limitations
+Non-Small Cell Lung Cancer,EGFR,EGFR L858R,Osimertinib,3rd-generation EGFR tyrosine kinase inhibitor,FDA Label & FLAURA Trial / CIViC,0.91,Sensitive,Requires molecular confirmation of EGFR sensitizing mutation; resistance via C797S may emerge.
+Non-Small Cell Lung Cancer,EGFR,EGFR Exon 19 del,Osimertinib,3rd-generation EGFR tyrosine kinase inhibitor,FDA Label & FLAURA Trial / CIViC,0.93,Sensitive,Requires confirmation of exon 19 deletion; brain-penetrant profile documented in literature.
+Non-Small Cell Lung Cancer,EGFR,EGFR T790M,Osimertinib,Selective T790M mutant-sparing EGFR TKI,AURA3 Trial / PharmGKB,0.88,Sensitive,T790M resistance mutation; first-generation TKIs (gefitinib/erlotinib) show resistance.
+Non-Small Cell Lung Cancer,EGFR,EGFR L858R,Gefitinib,1st-generation reversible EGFR TKI,IPASS Trial / DepMap GDSC,0.78,Sensitive,Lower CNS penetration and susceptibility to T790M acquired resistance compared to osimertinib.
+Non-Small Cell Lung Cancer,ALK,EML4-ALK Fusion,Alectinib,2nd-generation ALK tyrosine kinase inhibitor,ALEX Trial / CIViC,0.90,Sensitive,Requires FISH/NGS confirmation of ALK rearrangement.
+Non-Small Cell Lung Cancer,KRAS,KRAS G12C,Sotorasib,Covalent KRAS G12C inhibitor,CodeBreaK 200 / FDA Label,0.72,Moderate Sensitivity,Variable durability; co-mutations (KEAP1/STK11) may reduce response.
+Melanoma,BRAF,BRAF V600E,Dabrafenib + Trametinib,BRAF + MEK dual pathway inhibition,COMBI-d / COMBI-v / DepMap,0.87,Sensitive,Dual inhibition reduces MAPK reactivation compared to BRAF monotherapy.
+Melanoma,BRAF,BRAF V600K,Dabrafenib + Trametinib,BRAF + MEK dual pathway inhibition,COMBI-v / CIViC,0.82,Sensitive,Requires BRAF V600 mutation verification; wild-type BRAF is contraindicated.
+Breast Cancer,ERBB2,HER2 Amplification,Trastuzumab deruxtecan,HER2-directed antibody-drug conjugate,DESTINY-Breast03 / FDA,0.89,Sensitive,Monitor for interstitial lung disease; requires IHC/ISH HER2 assessment.
+Breast Cancer,BRCA1,BRCA1 Loss-of-Function,Olaparib,PARP1/2 synthetic lethality inhibitor,OlympiAD / DepMap GDSC,0.84,Sensitive,Homologous recombination deficiency context required; reversion mutations can confer resistance.
+Ovarian Cancer,BRCA2,BRCA2 Pathogenic Variant,Olaparib,PARP1/2 synthetic lethality inhibitor,SOLO1 / FDA Label,0.86,Sensitive,Requires germline or somatic BRCA1/2 or HRD status verification.
+Colorectal Cancer,KRAS,KRAS Wild-Type,Cetuximab,Anti-EGFR monoclonal antibody,NCCN / PharmGKB,0.76,Sensitive,Ineffective in KRAS/NRAS exon 2-4 mutant tumors.
+Colorectal Cancer,KRAS,KRAS G12D,Cetuximab,Anti-EGFR monoclonal antibody,NCCN / CIViC,0.14,Resistant,KRAS activating mutations bypass EGFR blockade; EGFR mAb therapy not supported.
+Chronic Myeloid Leukemia,BCR-ABL1,BCR-ABL1 Fusion,Imatinib,BCR-ABL1 ATP-competitive TKI,IRIS Trial / FDA Label,0.92,Sensitive,T315I gatekeeper mutation confers resistance to imatinib.
+Acute Lymphoblastic Leukemia,CD19,CD19+ B-cell lineage,Tisagenlecleucel (CAR-T),CD19-directed autologous CAR-T cell therapy,ELIANA Trial / FDA Label,0.85,Sensitive,Cell therapy subject to antigen escape (CD19 loss) and CRS/ICANS risk.
+Sickle Cell Disease,BCL11A,HBB Glu6Val,Exagamglogene autotemcel,CRISPR-Cas9 BCL11A erythroid enhancer editing,CLIMB SCD-121 / FDA Label,0.88,Sensitive,Requires myeloablative conditioning and autologous HSC mobilization.
+Spinal Muscular Atrophy,SMN1,SMN1 Biallelic Deletion,Onasemnogene abeparvovec,AAV9-mediated SMN1 gene replacement,STR1VE Trial / FDA Label,0.89,Sensitive,AAV9 anti-vector antibody screening and hepatic monitoring required.
+Retinal Dystrophy,RPE65,Biallelic RPE65 Mutation,Voretigene neparvovec,AAV2-hRPE65v2 subretinal gene therapy,NCT00999609 / FDA Label,0.83,Sensitive,Requires viable retinal cells and confirmed biallelic RPE65 mutations.
